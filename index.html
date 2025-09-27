@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ripple Co</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js"></script>
+    <style>
+        body {
+            margin: 0;
+            background: black;
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+
+        
+
+        header {
+            background: linear-gradient(to right, rgb(8, 0, 47), rgb(17, 0, 255));
+            width: 200px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            border-radius: 20%;
+            border: 1px solid white;
+        }
+
+        header h1 {
+            color: white;
+            font-family: sans-serif;
+            font-size: 44px;
+        }
+
+        #pressB {
+            background: linear-gradient(to right, rgb(0, 255, 132), rgb(255, 0, 238));
+            width: 200px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            border-radius: 20%;
+            border: 1px solid white;
+        }
+
+        main h1 {
+            color: white;
+            font-family: sans-serif;
+            font-size: 44px;
+        }
+
+        #pressC {
+            background: linear-gradient(to right, rgb(154, 3, 255), rgb(255, 255, 255));
+            width: 200px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            border-radius: 20%;
+            border: 1px solid white;
+        }
+        footer h1 {
+            color: white;
+            font-family: sans-serif;
+            font-size: 44px;
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        
+        <div id="pressA">
+            <header>
+                <h1>
+                    Ripple Co
+                </h1>
+            </header>
+        </div>
+
+        <br>
+
+        <div id="pressB">
+            <main>
+                <h1>
+                    Press Me
+                </h1>
+            </main>
+        </div>
+
+        <br>
+
+        <div id="pressC">
+            <main>
+                <h1>
+                    Press Me Again
+                </h1>
+            </main>
+        </div>
+        
+    </div>
+
+    <script>
+        let pressA = document.getElementById("pressA");
+        let pressB = document.getElementById("pressB");
+        let pressC = document.getElementById("pressC");
+
+        pressA.addEventListener("click", function() {
+            alert("Welcome To Ripple Co");
+        })
+
+        pressB.addEventListener("click", function() {
+            alert("กดหาพ่อมึงอ๋อสัส");
+        })
+
+        pressC.addEventListener("click", function() {
+            alert("ส้นตีนเสือกกดอีกไอหน้าหี");
+        })
+
+    </script>
+
+    
+</body>
+</html>
